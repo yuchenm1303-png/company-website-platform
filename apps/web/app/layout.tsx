@@ -3,10 +3,14 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "企业名称｜创新技术与综合服务",
-    template: "%s｜企业名称"
+    default: "NEXORA｜产业数字化与综合服务",
+    template: "%s｜NEXORA"
   },
-  description: "面向产业客户提供专业、可靠、持续创新的产品与综合服务。"
+  description: "连接企业品牌、数字化平台、微信服务与访客门禁的一体化企业门户。",
+  robots: {
+    index: false,
+    follow: false
+  }
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
