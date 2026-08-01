@@ -1,36 +1,52 @@
 # Company Website Platform
 
-企业官网、内容管理后台、业务 API、微信小程序和访客预约门禁对接的一体化项目骨架。
+企业官网、内容管理、微信小程序与访客预约门禁平台的单仓库工程。
 
-## 当前包含
+## 当前状态
 
-- `apps/web`：企业官网，Next.js + TypeScript，包含响应式首页、导航、产业/服务、优势、新闻和联系入口。
-- `apps/admin`：运营管理后台，React + Vite，预留内容管理、预约审批和门禁记录模块。
-- `apps/api`：Fastify API，包含健康检查、站点配置和访客预约示例接口。
-- `apps/miniprogram`：原生微信小程序骨架，包含访客预约入口页。
-- `packages/shared`：多端共享类型。
-- `docker-compose.yml`：本地 PostgreSQL 与 Redis。
-- `docs/ARCHITECTURE.md`：系统边界和后续开发路线。
+- 官网已采用原创临时品牌 **NEXORA** 完成第一版视觉与响应式排版
+- 临时 Logo、品牌色和文案均集中配置，委托方提供正式样板后可快速替换
+- 管理后台、API、小程序和门禁适配层已建立基础骨架
+- 临时品牌替换说明见 `docs/TEMPORARY_BRAND.md`
 
-## 本地启动
+## 工程结构
+
+```text
+apps/
+├── web/          # Next.js 企业官网
+├── admin/        # React + Vite 管理后台
+├── api/          # Fastify 后端 API
+└── miniprogram/  # 微信小程序
+packages/
+└── shared/       # 多端共享类型
+docs/             # 架构与品牌替换文档
+```
+
+## 本地运行
 
 ```bash
 npm install
 npm run dev:web
+```
+
+官网默认地址：`http://localhost:3000`
+
+```bash
 npm run dev:admin
 npm run dev:api
 ```
 
-默认地址：
+管理后台默认地址：`http://localhost:5173`
 
-- 官网：http://localhost:3000
-- 管理后台：http://localhost:5173
-- API：http://localhost:4000
-- 健康检查：http://localhost:4000/health
+API 默认地址：`http://localhost:4000`
 
 ## 开发原则
 
-1. 官网、后台、小程序共用 API 和业务数据。
-2. 门禁厂家差异封装在独立适配层，不让业务代码直接依赖某一品牌 SDK。
-3. 微信密钥、数据库密码、门禁密钥只放环境变量，不提交仓库。
-4. 真实访客隐私数据上线前需要加密、脱敏、权限审计和保留期限策略。
+1. 官网、后台和小程序共用 API 与业务数据。
+2. 门禁厂家差异封装在独立适配层。
+3. 微信密钥、数据库密码和门禁密钥只通过环境变量注入。
+4. 正式接入真实访客数据前完成加密、脱敏、权限审计与保留期限设计。
+
+## 注意
+
+正式接入微信 AppSecret、数据库密码、门禁密钥和真实访客数据前，请将仓库设为 Private。
