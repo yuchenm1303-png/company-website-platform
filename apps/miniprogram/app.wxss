@@ -1,0 +1,2 @@
+page { background: #f3f6f5; color: #132229; font-family: sans-serif; }
+button::after { border: 0; }

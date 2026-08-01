@@ -1,0 +1,11 @@
+{
+  "pages": ["pages/index/index"],
+  "window": {
+    "navigationBarTitleText": "访客预约",
+    "navigationBarBackgroundColor": "#071922",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f3f6f5"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

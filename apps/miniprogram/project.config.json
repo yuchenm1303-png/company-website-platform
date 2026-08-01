@@ -1,0 +1,8 @@
+{
+  "description": "企业访客预约微信小程序",
+  "compileType": "miniprogram",
+  "libVersion": "trial",
+  "appid": "touristappid",
+  "projectname": "company-visitor-miniprogram",
+  "setting": { "es6": true, "enhance": true, "postcss": true, "minified": true }
+}
