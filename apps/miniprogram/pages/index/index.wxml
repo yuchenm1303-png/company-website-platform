@@ -1,0 +1,12 @@
+<view class="page">
+  <view class="hero">
+    <text class="eyebrow">VISITOR SERVICE</text>
+    <text class="title">访客预约与通行服务</text>
+    <text class="description">提交来访信息，查看审批状态，并在审核通过后获取临时通行凭证。</text>
+  </view>
+  <view class="card">
+    <view class="feature" wx:for="{{features}}" wx:key="*this"><text class="dot"></text><text>{{item}}</text></view>
+  </view>
+  <button class="primary" bindtap="startAppointment">开始预约</button>
+  <text class="notice">正式接入时将补充隐私协议、实名核验和门禁授权说明。</text>
+</view>
